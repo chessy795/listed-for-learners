@@ -4,6 +4,10 @@ Code and derived results for: Peter Pang (2026). *Listed for Learners, Missing f
 
 The study compares each level of a learner vocabulary or grammar list with a list of the same size ranked by spoken use on half of a YouTube subtitle corpus (YODAS), and scores both on the other half.
 
+**Links**
+- Archived release (Zenodo): https://doi.org/10.5281/zenodo.24923389
+- Author: Peter Pang, Independent Researcher, Hong Kong, ORCID [0009-0006-5503-0604](https://orcid.org/0009-0006-5503-0604)
+
 ## Contents
 
 - `paper/` — the paper (Markdown, and PDF).

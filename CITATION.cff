@@ -4,5 +4,9 @@ title: "Listed for Learners, Missing from Speech: Graded Vocabulary and Grammar 
 authors:
   - family-names: Pang
     given-names: Peter
+    affiliation: "Independent Researcher, Hong Kong"
+    orcid: "https://orcid.org/0009-0006-5503-0604"
+doi: 10.5281/zenodo.24923389
+repository-code: "https://github.com/chessy795/listed-for-learners"
 date-released: 2026-12-07
 license: MIT
