@@ -1,0 +1,249 @@
+{
+ "lang": "en",
+ "raw_line_cap": 400000,
+ "entries": 8748,
+ "dropped_entries": 97,
+ "dropped_examples": [
+  "a",
+  "a.m.",
+  "against",
+  "alongside",
+  "among",
+  "amongst",
+  "an",
+  "are",
+  "at",
+  "be",
+  "been",
+  "being",
+  "beneath",
+  "beside",
+  "between",
+  "beyond",
+  "by",
+  "café",
+  "concerning",
+  "could",
+  "cybercafé",
+  "despite",
+  "did",
+  "do",
+  "does",
+  "doing",
+  "done",
+  "during",
+  "eight",
+  "eighteen"
+ ],
+ "videos_train": 1726,
+ "videos_test": 1749,
+ "test_tokens": 1513183,
+ "test_function_tokens": 410092,
+ "test_lines": 173586,
+ "rows": [
+  {
+   "level": "A1",
+   "entries": 1022,
+   "units": 1007,
+   "list": [
+    0.709860605095352,
+    0.133824156325971,
+    0.3482826956090929,
+    0.7717258322392794
+   ],
+   "spoken": [
+    0.8020741708041922,
+    0.24475476132867857,
+    0.530273178712569,
+    0.8442770794608155
+   ],
+   "gap_ci95": [
+    0.0889052637267974,
+    0.09566093523967564
+   ]
+  },
+  {
+   "level": "A2",
+   "entries": 2277,
+   "units": 2188,
+   "list": [
+    0.813221533680989,
+    0.2675791826529789,
+    0.5532934683672647,
+    0.8530475361037813
+   ],
+   "spoken": [
+    0.8769355722341581,
+    0.41562107543235055,
+    0.7184047100572627,
+    0.9031760928624352
+   ],
+   "gap_ci95": [
+    0.061011036722255274,
+    0.06676930285484789
+   ]
+  },
+  {
+   "level": "B1",
+   "entries": 4442,
+   "units": 4214,
+   "list": [
+    0.8825885567046418,
+    0.4307432627055177,
+    0.7314702798612791,
+    0.90762371475738
+   ],
+   "spoken": [
+    0.9234620003000298,
+    0.5756455013653174,
+    0.8415309990437017,
+    0.9397818824661059
+   ],
+   "gap_ci95": [
+    0.0387452694419274,
+    0.0431316895109788
+   ]
+  },
+  {
+   "level": "B2",
+   "entries": 6925,
+   "units": 6554,
+   "list": [
+    0.9138934286203321,
+    0.5421577777009666,
+    0.8145760602813591,
+    0.9322535778814782
+   ],
+   "spoken": [
+    0.9448976098726988,
+    0.6705552291083382,
+    0.8952277257382508,
+    0.9566468653728666
+   ],
+   "gap_ci95": [
+    0.0292856667698067,
+    0.03270759551543191
+   ]
+  },
+  {
+   "level": "C1",
+   "entries": 7852,
+   "units": 7454,
+   "list": [
+    0.9175638372886822,
+    0.5573894208058253,
+    0.8238682843086425,
+    0.9351413604398747
+   ],
+   "spoken": [
+    0.950057593827052,
+    0.6950675745739864,
+    0.907584713052896,
+    0.9607066072194564
+   ],
+   "gap_ci95": [
+    0.03076448334925071,
+    0.03419804683320148
+   ]
+  },
+  {
+   "level": "C2",
+   "entries": 8748,
+   "units": 8337,
+   "list": [
+    0.919054073433286,
+    0.5636687290449691,
+    0.8275264134204371,
+    0.9363138396745135
+   ],
+   "spoken": [
+    0.9544628772593929,
+    0.7163653750878527,
+    0.9188298595508855,
+    0.9641725702252668
+   ],
+   "gap_ci95": [
+    0.033644449686790937,
+    0.03713844736355804
+   ]
+  }
+ ],
+ "spoken_top_not_in_first_levels": [
+  "oh",
+  "able",
+  "gonna",
+  "uh",
+  "um",
+  "data",
+  "god",
+  "sort",
+  "term",
+  "process",
+  "project",
+  "sometimes",
+  "link",
+  "whether"
+ ],
+ "beginner_rare_in_speech": [
+  "waitress",
+  "hamburger",
+  "grandpa",
+  "jewellery",
+  "mommie",
+  "yoghurt",
+  "waiter",
+  "practise",
+  "foggy",
+  "volleyball",
+  "vase",
+  "aeroplane",
+  "trousers",
+  "apron",
+  "yogurt",
+  "snowy",
+  "merry",
+  "maths",
+  "tee",
+  "nationality",
+  "burger",
+  "kite",
+  "haircut",
+  "sofa",
+  "bee",
+  "biscuit",
+  "couch",
+  "olympics",
+  "rude",
+  "dvd",
+  "neighbour",
+  "skirt",
+  "theatre",
+  "jeans",
+  "coke",
+  "hometown",
+  "cloudy",
+  "sandwich",
+  "bookstore",
+  "foreigner",
+  "rainy",
+  "baseball",
+  "fairy",
+  "grandma",
+  "rabbit",
+  "basketball",
+  "cartoon",
+  "grandparent",
+  "underline",
+  "lonely",
+  "piano",
+  "cafe",
+  "handsome",
+  "subway",
+  "classmate",
+  "awake",
+  "grandmother",
+  "greet",
+  "banana",
+  "pardon"
+ ]
+}

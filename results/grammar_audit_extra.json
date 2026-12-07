@@ -1,0 +1,30 @@
+{
+ "zh_frames_v2": {
+  "n": 100,
+  "haiku_yes": 88,
+  "gemini_yes": 86,
+  "both_yes": 86,
+  "agreement": 98,
+  "kappa": 0.912,
+  "causal_frame_cases": 54,
+  "causal_frame_both_yes": 53,
+  "other_both_yes": 33,
+  "other_n": 46
+ },
+ "zh_frames_v1": {
+  "n": 100,
+  "haiku_yes": 46,
+  "gemini_yes": 48,
+  "both_yes": 43,
+  "agreement": 92
+ },
+ "zh_word_class_rows_first_sample": {
+  "n": 92,
+  "both_yes": 80,
+  "agreement": 89
+ },
+ "ja_without_5_patterns": {
+  "n": 83,
+  "both_yes": 71
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "ja": {
+  "haiku": 0.74,
+  "gemini_neon": 0.84,
+  "both_yes": 0.73,
+  "agreement": 0.88,
+  "kappa": 0.644
+ },
+ "ko": {
+  "haiku": 0.93,
+  "gemini_neon": 0.94,
+  "both_yes": 0.91,
+  "agreement": 0.95,
+  "kappa": 0.589
+ },
+ "zh": {
+  "haiku": 0.87,
+  "gemini_neon": 0.86,
+  "both_yes": 0.85,
+  "agreement": 0.97,
+  "kappa": 0.872
+ }
+}

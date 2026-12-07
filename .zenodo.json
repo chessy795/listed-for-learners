@@ -1,0 +1,8 @@
+{
+ "title": "Listed for Learners, Missing from Speech: Graded Vocabulary and Grammar Lists against YouTube Speech in Chinese, Japanese and Korean (code and derived results)",
+ "creators": [{"name": "Pang, Peter"}],
+ "upload_type": "software",
+ "license": "MIT",
+ "keywords": ["vocabulary lists", "grammar lists", "spoken corpus", "YouTube subtitles", "Chinese", "Japanese", "Korean", "lexical coverage", "HSK", "JLPT", "TOPIK"],
+ "description": "Code and per-level results comparing graded learner vocabulary and grammar lists for Chinese, Japanese and Korean (English as anchor) with equal-size lists ranked by spoken use on held-out YouTube subtitles. Subtitle text and learner lists are not redistributed."
+}

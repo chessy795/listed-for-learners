@@ -1,0 +1,25 @@
+list	level	units	list_cov	spoken_cov
+Chinese (GF 0025-2021)	1	492	46.4	69.0
+Chinese (GF 0025-2021)	2	1242	63.6	80.8
+Chinese (GF 0025-2021)	3	2191	76.1	87.0
+Chinese (GF 0025-2021)	4	3167	81.6	90.4
+Chinese (GF 0025-2021)	5	4228	85.7	92.7
+Chinese (GF 0025-2021)	6	5346	88.9	94.1
+Chinese (GF 0025-2021)	7-9	10962	94.6	97.2
+Japanese (JLPT N5–N1)	N5	648	42.8	62.4
+Japanese (JLPT N5–N1)	N4	1261	57.2	71.6
+Japanese (JLPT N5–N1)	N3	3136	72.5	83.3
+Japanese (JLPT N5–N1)	N2	4662	76.9	87.6
+Japanese (JLPT N5–N1)	N1	7190	81.9	91.4
+Korean (NIKL levels 1–6)	1	649	44.2	62.7
+Korean (NIKL levels 1–6)	2	1667	61.1	75.9
+Korean (NIKL levels 1–6)	3	3102	71.1	83.2
+Korean (NIKL levels 1–6)	4	4979	79.4	87.8
+Korean (NIKL levels 1–6)	5	6895	82.7	90.4
+Korean (NIKL levels 1–6)	6	9159	84.9	92.3
+English (CEFR-J + Octanove)	A1	1007	71.0	80.2
+English (CEFR-J + Octanove)	A2	2188	81.3	87.7
+English (CEFR-J + Octanove)	B1	4214	88.3	92.3
+English (CEFR-J + Octanove)	B2	6554	91.4	94.5
+English (CEFR-J + Octanove)	C1	7454	91.8	95.0
+English (CEFR-J + Octanove)	C2	8337	91.9	95.4
